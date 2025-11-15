@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar Membros por Talento</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+    <aside class="sidebar">
+        <h2>Comunidade</h2>
+        <p>Menu de navegação</p>
+        <nav class="nav-links">
+            <a href="index.html">🏠 Início</a>
+            <a href="inscricao.html">📝 Nova Inscrição</a>
+            <a href="lista-inscricoes.html">📋 Inscrições Pendentes</a>
+            <a href="aprovados.html">✅ Membros Aprovados</a>
+            <a href="cadastrar-membro.html">➕ Cadastrar Membro</a>
+            <a href="talentos.html">⭐ Cadastro de Talentos</a>
+            <a href="associar-talentos.html">🔗 Associar Talentos</a>
+            <a href="buscar-por-talento.html">🔍 Buscar por Talento</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <div class="page-header">
+            <h1>Buscar Membros por Talento</h1>
+            <a class="btn btn-secondary" href="index.html">← Voltar ao início</a>
+        </div>
+
+        <div class="card">
+            <form id="formBusca">
+                <label>Selecione um Talento:</label>
+                <select id="talentoSelect"></select>
+
+                <button type="submit" class="btn btn-primary">Buscar</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top: 20px;">
+            <table id="resultadoTabela"></table>
+        </div>
+    </main>
+</div>
+
+<script src="js/buscar-talento.js"></script>
+</body>
+</html>
